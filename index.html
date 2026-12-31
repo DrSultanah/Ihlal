@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رحلة في تفاعلات الإحلال</title>
+<meta name="claude:search" content="درس كيمياء تفاعلي للصف الأول الثانوي عن تفاعلات الإحلال البسيط والمزدوج. تتضمن الصفحة اختبارًا تشخيصيًا ومختبر سلسلة النشاط وألعابًا ومهمة كتابية ولوحة شرف.">
+<style>
+:root{--bg:#f3f8f8;--card:#fff;--ink:#17303a;--mut:#5b727a;--a:#0f766e;--b:#b4234a;--line:#d5e3e3;--ok:#dcfce7;--no:#fee2e2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Segoe UI",Tahoma,sans-serif}
+main,header,footer{max-width:760px;margin:auto;padding:12px}
+header{text-align:center}h1{margin:8px 0;color:var(--a);font-size:1.8rem}h2{color:var(--a);margin:0 0 8px;font-size:1.3rem}h3{margin:14px 0 6px;color:var(--b);font-size:1.05rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+button,select,input,textarea{font:inherit;color:inherit;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px}
+button{cursor:pointer}button.p{background:var(--a);color:#fff;border-color:var(--a)}button.ok{background:var(--ok)}button.no{background:var(--no)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.eq{direction:ltr;text-align:center;background:#eef6f6;border-radius:10px;padding:8px;margin:8px 0;font-family:Cambria,serif;overflow-wrap:anywhere;font-size:.95rem}
+.fb{font-weight:600;margin:6px 0;min-height:1.6em}
+nav{position:sticky;top:0;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:8px;z-index:2;white-space:nowrap}
+nav a{text-decoration:none;color:var(--a);border:1px solid var(--line);background:#fff;border-radius:20px;padding:2px 12px;font-size:.9rem}
+.stage{direction:ltr;display:flex;justify-content:center;gap:28px;align-items:center;padding:34px 0;font-weight:700;overflow:hidden}
+.pair{display:flex;gap:2px}.ion{min-width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;padding:0 6px;transition:transform 1s}
+textarea{width:100%;min-height:90px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body{background:linear-gradient(160deg,#eef2ff,#fdf2f8 50%,#ecfeff) fixed}
+.hero{position:relative;overflow:hidden;margin-top:12px;padding:30px 14px;border-radius:26px;color:#fff;background:linear-gradient(135deg,#6d28d9,#db2777 55%,#f97316);box-shadow:0 10px 28px #6d28d955}
+.hero h1{color:#fff;font-size:2rem;position:relative}.hero div{position:relative}
+.school{display:inline-block;background:#fff;color:#6d28d9;font-weight:800;border-radius:30px;padding:3px 18px;margin-bottom:6px}
+.hero i{position:absolute;bottom:-50px;width:26px;height:26px;border-radius:50%;background:#ffffff40;animation:up 7s linear infinite}
+@keyframes up{to{transform:translateY(-340px)}}
+section{--c:#6d28d9;--t:#f5f3ff;border:2px solid color-mix(in srgb,var(--c) 25%,#fff);border-top:9px solid var(--c);border-radius:22px;box-shadow:0 8px 22px #312e8118}
+section:nth-of-type(5n+2){--c:#db2777;--t:#fdf2f8}section:nth-of-type(5n+3){--c:#c2410c;--t:#fff7ed}section:nth-of-type(5n+4){--c:#0f766e;--t:#f0fdfa}section:nth-of-type(5n){--c:#1d4ed8;--t:#eff6ff}
+h2{color:var(--c);background:var(--t);border-radius:14px;padding:4px 12px}h3{color:var(--c)}
+.eq{background:var(--t);border:1px dashed var(--c)}
+button{transition:transform .15s}button:active{transform:scale(.94)}
+button.p{background:linear-gradient(135deg,#6d28d9,#db2777);border:0;font-weight:700;box-shadow:0 4px 12px #db277755}
+nav{background:#ffffffe6}nav a{background:linear-gradient(135deg,#6d28d9,#db2777);color:#fff;border:0;font-weight:600}
+.ion{box-shadow:inset -6px -8px 12px #0004,0 6px 12px #0003}
+</style>
+</head>
+<body>
+<header>
+<div class="hero"><i style="right:8%"></i><i style="right:28%;animation-delay:2s;width:16px;height:16px"></i><i style="right:70%;animation-delay:1s"></i><i style="right:90%;animation-delay:4s;width:18px;height:18px"></i>
+<div class="school">🏫 مدرسة الموهوبات العلمية</div>
+<h1>🧪 رحلة في تفاعلات الإحلال</h1>
+<div>كيمياء · الصف الأول الثانوي</div>
+<div><b>المعلمة: د. سلطانه العتيبي</b></div>
+</div>
+</header>
+<nav><a href="#start">البداية</a><a href="#video">الفيديو</a><a href="#diag">تشخيصي</a><a href="#simple">الإحلال البسيط</a><a href="#series">سلسلة النشاط</a><a href="#double">المزدوج</a><a href="#lab">المختبر</a><a href="#games">الألعاب</a><a href="#sum">الملخص</a><a href="#honor">لوحة الشرف</a></nav>
+<main>
+<section id="start">
+<h2>💭 فكّري أولًا</h2>
+<p>وضعنا صفيحة نحاس في محلول نترات الفضة، فتراكمت عليها بلورات لامعة. من أين جاءت؟</p>
+<button onclick="this.nextElementSibling.hidden=false">اكشفي الإجابة</button>
+<p hidden>إنها ذرات <b>الفضة</b>؛ حلّت ذرات النحاس محلها في المركب.</p>
+<h3>🎯 أهداف الدرس</h3>
+<ol><li>أميّز بين الإحلال البسيط والإحلال المزدوج.</li><li>أستعمل سلسلة النشاط الكيميائي لأتوقع حدوث التفاعل.</li><li>أكتب معادلات موزونة لتفاعلات الإحلال.</li><li>أحدد ناتج الإحلال المزدوج: ماء أو راسب أو غاز.</li></ol>
+</section>
+
+<section id="video"><h2>🎬 فيديو الدرس</h2>
+<p>شاهدي ثم أجيبي: ما الفرق بين الإحلال البسيط والمزدوج؟</p>
+<p><a href="https://www.youtube.com/watch?v=B1FP0fZ7ld4" target="_blank" rel="noopener" style="display:block;text-align:center;background:#c4141b;color:#fff;border-radius:14px;padding:28px 12px;text-decoration:none;font-weight:700">▶️ تفاعلات الإحلال · السنة الأولى المشتركة (YouTube)</a></p>
+</section>
+
+<section id="diag"><h2>🔍 اختبار تشخيصي</h2><p>ماذا تعرفين قبل الدرس؟</p><div id="q1"></div></section>
+
+<section id="simple">
+<h2>🔁 الإحلال البسيط</h2>
+<p>تفاعل تحل فيه ذرات عنصر محل ذرات عنصر آخر في مركب.</p>
+<div class="eq">A + BX → AX + B</div>
+<div class="stage" id="s1"><div class="ion" style="background:#0f766e">A</div><div class="pair"><div class="ion" style="background:#b4234a">B</div><div class="ion" style="background:#475569">X</div></div></div>
+<button class="p" onclick="swap1()">▶️ شاهدي الإحلال</button>
+<h3>1) فلز يحل محل الهيدروجين</h3>
+<div class="eq">2Li(s) + 2H₂O(l) → 2LiOH(aq) + H₂(g)</div>
+<h3>2) فلز يحل محل فلز آخر</h3>
+<div class="eq">Cu(s) + 2AgNO₃(aq) → Cu(NO₃)₂(aq) + 2Ag(s)</div>
+<h3>3) لافلز يحل محل لافلز</h3>
+<div class="eq">F₂(g) + 2NaBr(aq) → 2NaF(aq) + Br₂(l)</div>
+<div class="eq">Br₂(l) + 2NaF(aq) → NR</div>
+<p>NR تعني: لا يحدث تفاعل.</p>
+</section>
+
+<section id="series">
+<h2>⚗️ مختبر سلسلة النشاط</h2>
+<p>العنصر الأنشط يحل محل الأقل نشاطًا (الترتيب من الأنشط إلى الأقل).</p>
+<p><b>الفلزات:</b> <span dir="ltr" style="display:block">Li &gt; Rb &gt; K &gt; Ca &gt; Na &gt; Mg &gt; Al &gt; Mn &gt; Zn &gt; Fe &gt; Ni &gt; Sn &gt; Pb &gt; Cu &gt; Ag &gt; Pt &gt; Au</span></p>
+<p><b>الهالوجينات:</b> <span dir="ltr" style="display:block">F &gt; Cl &gt; Br &gt; I</span></p>
+<div class="row">العنصر الحر <select id="e1"></select> يُضاف إلى مركب يحوي <select id="e2"></select></div>
+<p>توقّعي:</p>
+<div class="row"><button onclick="predict(true)">يحدث تفاعل</button><button onclick="predict(false)">NR لا يحدث</button></div>
+<div class="fb" id="pf"></div>
+</section>
+
+<section id="double">
+<h2>🔀 الإحلال المزدوج</h2>
+<p>تفاعل تتبادل فيه الأيونات بين مركبين.</p>
+<div class="eq">AX + BY → AY + BX</div>
+<div class="stage" id="s2"><div class="pair"><div class="ion" style="background:#0f766e">A⁺</div><div class="ion" style="background:#475569">X⁻</div></div><div class="pair"><div class="ion" style="background:#b4234a">B⁺</div><div class="ion" style="background:#b45309">Y⁻</div></div></div>
+<button class="p" onclick="swap2()">▶️ بدّلي الأيونات</button>
+<h3>ينتج ماء 💧</h3><div class="eq">Ca(OH)₂(aq) + 2HCl(aq) → CaCl₂(aq) + 2H₂O(l)</div>
+<h3>ينتج راسب 🔵</h3><div class="eq">2NaOH(aq) + CuCl₂(aq) → 2NaCl(aq) + Cu(OH)₂(s)</div>
+<p>الراسب: مادة صلبة تتكون خلال تفاعل في محلول.</p>
+<h3>ينتج غاز 💨</h3><div class="eq">KCN(aq) + HBr(aq) → KBr(aq) + HCN(g)</div>
+<p>⚠️ غاز HCN شديد السمية، فهذا التفاعل للدراسة النظرية فقط.</p>
+<h3>🪜 رتّبي خطوات كتابة المعادلة</h3>
+<p>اضغطي الخطوات بالترتيب الصحيح.</p>
+<div id="steps" class="row"></div><ol id="done"></ol>
+<p><b>مثال الكتاب بعد الوزن:</b></p>
+<div class="eq">2Al(NO₃)₃ + 3H₂SO₄ → Al₂(SO₄)₃ + 6HNO₃</div>
+</section>
+
+<section id="lab">
+<h2>🔬 المختبر الافتراضي</h2>
+<h3>التجربة ١: فلز في محلول (إحلال بسيط)</h3>
+<div class="row">الشريحة <select id="lm"><option>Mg</option><option>Zn</option><option selected>Cu</option><option>Ag</option></select> المحلول <select id="ls"><option>AgNO₃</option><option>Cu(NO₃)₂</option><option>Zn(NO₃)₂</option></select><button class="p" onclick="runLab()">ابدئي التجربة</button></div>
+<svg viewBox="0 0 220 190" style="display:block;max-width:260px;margin:auto" role="img" aria-label="كأس التجربة">
+<rect id="liq" x="45" y="70" width="130" height="108" fill="#e8f4fb" style="transition:fill 2s"/>
+<rect id="strip" x="98" y="15" width="24" height="145" rx="3" fill="#b87333"/>
+<rect id="dep" x="93" y="80" width="34" height="84" rx="14" fill="#ccc" opacity="0" style="transition:opacity 2s"/>
+<path d="M35 40 L45 50 V180 H175 V40" fill="none" stroke="#64858d" stroke-width="3"/>
+</svg>
+<div class="fb" id="lr">اختاري ثم توقّعي قبل أن تبدئي.</div><div class="eq" id="le">—</div>
+<h3>التجربة ٢: خلط محلولين (إحلال مزدوج)</h3>
+<div class="row"><button onclick="mixT(0)">NaOH + CuCl₂</button><button onclick="mixT(1)">Ca(OH)₂ + HCl</button><button onclick="mixT(2)">KCN + HBr (محاكاة فقط)</button></div>
+<svg viewBox="0 0 100 180" style="display:block;height:190px;margin:auto" role="img" aria-label="أنبوب الاختبار">
+<path id="tl" d="M32 60 H68 V150 A18 18 0 0 1 32 150 Z" fill="#e8f4fb" style="transition:fill 1s"/>
+<g id="ppt" opacity="0" fill="#1d6fd1" style="transition:opacity 2s"><ellipse cx="50" cy="150" rx="17" ry="14"/><circle cx="42" cy="130" r="6"/><circle cx="57" cy="118" r="5"/></g>
+<g id="gas" opacity="0" fill="#fff" stroke="#64858d"><circle cx="43" cy="130" r="4"/><circle cx="56" cy="102" r="5"/><circle cx="47" cy="76" r="4"/><circle cx="55" cy="40" r="6"/></g>
+<path d="M30 20 V150 A20 20 0 0 0 70 150 V20" fill="none" stroke="#64858d" stroke-width="3"/>
+</svg>
+<div class="fb" id="mr"></div><div class="eq" id="me">—</div>
+<h3>📋 سجل ملاحظاتي</h3><ul id="log"></ul>
+</section>
+
+<section id="games">
+<h2>🎮 ساحة الألعاب</h2>
+<h3>١. صنّفي التفاعل</h3><div id="g1"></div>
+<h3>٢. زِني المعادلة</h3><div id="g2"></div>
+<h3>٣. ماء أم راسب أم غاز؟</h3><div id="g3"></div>
+</section>
+
+<section id="sum">
+<h2>📝 أكملي الملخص</h2>
+<div id="fill"></div>
+<button class="p" onclick="checkFill()">تحقّقي</button> <span class="fb" id="ff"></span>
+<h3>✍️ مهمة كتابية</h3>
+<p>لماذا لا يحدث تفاعل عند وضع سلك فضة في محلول نترات النحاس II؟</p>
+<textarea id="essay" placeholder="اكتبي تفسيرك هنا"></textarea>
+<button onclick="this.nextElementSibling.hidden=false">إجابة نموذجية</button>
+<p hidden>لأن الفضة تقع بعد النحاس في سلسلة النشاط، فهي أقل نشاطًا منه ولا تستطيع أن تحل محله.</p>
+</section>
+
+<section id="honor">
+<h2>🏆 لوحة الشرف</h2>
+<div class="row"><input id="nm" placeholder="اسم الطالبة"><input id="why" placeholder="سبب التكريم"><select id="st"><option>⭐⭐⭐</option><option>⭐⭐</option><option>⭐</option></select><button class="p" onclick="addH()">إضافة</button></div>
+<ul id="hl"></ul>
+<div class="row"><button onclick="copyH()">نسخ القائمة</button><button id="clr" onclick="clearH()">مسح القائمة</button><span id="hm"></span></div>
+</section>
+</main>
+<footer style="text-align:center;color:var(--mut)">مدرسة الموهوبات العلمية · معلمة المادة: د. سلطانه العتيبي</footer>
+<script>
+const $=id=>document.getElementById(id);
+function el(t,x,p){const e=document.createElement(t);if(x!=null)e.textContent=x;if(p)p.appendChild(e);return e}
+const mix=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(v=>v[1]);
+// أسئلة اختيار من متعدد: [السؤال، الخيارات (الأول صحيح)، التفسير، معادلة؟]
+function quiz(box,qs){let score=0,done=0;const total=el('p','',null);
+qs.forEach(([q,o,why,isEq])=>{const d=el('div',null,$(box));const p=el('p',q,d);if(isEq){p.className='eq'}
+const r=el('div',null,d);r.className='row';const f=el('div','',d);f.className='fb';let answered=false;
+mix(o).forEach(c=>{const b=el('button',c,r);b.onclick=()=>{if(answered)return;answered=true;done++;const ok=c===o[0];if(ok)score++;b.className=ok?'ok':'no';
+[...r.children].forEach(k=>{if(k.textContent===o[0])k.className='ok'});f.textContent=(ok?'أحسنتِ! ':'ليست هذه. ')+why;if(done===qs.length)total.textContent='نتيجتك: '+score+' من '+qs.length}})});
+$(box).appendChild(total);total.className='fb'}
+quiz('q1',[["عند تفاعل الإحلال البسيط:",["عنصر يحل محل عنصر في مركب","مركبان يتحدان في مركب واحد","مركب يتفكك إلى عناصره"],"هذا تعريف الإحلال البسيط."],
+["أي الفلزين أنشط؟",["النحاس","الفضة"],"النحاس يسبق الفضة في سلسلة النشاط."],
+["المادة الصلبة المتكونة في محلول تسمى:",["راسبًا","مذيبًا","غازًا"],"مثل Cu(OH)₂."]]);
+quiz('g1',[["Zn + CuSO₄ → ZnSO₄ + Cu",["إحلال بسيط","إحلال مزدوج"],"الخارصين حل محل النحاس.",1],
+["AgNO₃ + NaCl → AgCl + NaNO₃",["إحلال مزدوج","إحلال بسيط"],"تبادل المركبان أيوناتهما.",1],
+["Cl₂ + 2KI → 2KCl + I₂",["إحلال بسيط","إحلال مزدوج"],"الكلور أنشط من اليود.",1]]);
+quiz('g2',[["Mg + __ HCl → MgCl₂ + H₂",["2","1","3"],"نحتاج ذرتي Cl وذرتي H.",1],
+["2Na + 2H₂O → __ NaOH + H₂",["2","1","4"],"لدينا ذرتا Na.",1],
+["Al(OH)₃ + __ HCl → AlCl₃ + 3H₂O",["3","2","6"],"نحتاج ثلاث ذرات Cl.",1]]);
+quiz('g3',[["NaOH + HCl → NaCl + ؟",["ماء","راسب","غاز"],"ينتج H₂O من H⁺ و OH⁻."],
+["AgNO₃ + NaCl → NaNO₃ + AgCl",["راسب","ماء","غاز"],"AgCl لا يذوب في الماء."],
+["Na₂S + 2HCl → 2NaCl + H₂S",["غاز","راسب","ماء"],"H₂S غاز."]]);
+let w1=false,w2=false;
+function swap1(){w1=!w1;const a=$('s1').children[0],p=$('s1').children[1],b=p.children[0];
+const d=b.getBoundingClientRect().left-a.getBoundingClientRect().left;
+if(w1){a.style.transform=`translateX(${d}px)`;b.style.transform=`translateX(${-d}px)`}else{a.style.transform=b.style.transform=''}}
+function swap2(){w2=!w2;const x=$('s2').children[0].children[1],y=$('s2').children[1].children[1];
+if(w2){const d=y.getBoundingClientRect().left-x.getBoundingClientRect().left;x.style.transform=`translateX(${d}px)`;y.style.transform=`translateX(${-d}px)`}else{x.style.transform=y.style.transform=''}}
+const M='Li Rb K Ca Na Mg Al Mn Zn Fe Ni Sn Pb Cu Ag Pt Au'.split(' '),H='F Cl Br I'.split(' ');
+[...M,...H].forEach(s=>{el('option',s,$('e1'));el('option',s,$('e2'))});$('e1').value='Cu';$('e2').value='Ag';
+$('e1').onchange=$('e2').onchange=()=>$('pf').textContent='';
+function predict(g){const a=$('e1').value,b=$('e2').value,L=M.includes(a)?M:H;
+if(a===b||!L.includes(b)){$('pf').textContent='اختاري عنصرين مختلفين من المجموعة نفسها (فلزين أو هالوجينين).';return}
+const r=L.indexOf(a)<L.indexOf(b);$('pf').textContent=(g===r?'✅ صحيح: ':'❌ حاولي تتذكري: ')+(r?`${a} أنشط من ${b}، فيحل محله.`:`${a} أقل نشاطًا من ${b}، إذن NR.`)}
+const S=['كتابة صيغ المتفاعلات','تعيين الأيونات الموجبة والسالبة','ربط كل أيون موجب بالسالب في المركب الآخر','كتابة صيغ النواتج','كتابة المعادلة كاملة','وزن المعادلة'];
+let n=0;mix(S).forEach(s=>{const b=el('button',s,$('steps'));b.onclick=()=>{if(s===S[n]){el('li',s,$('done'));b.remove();n++}else{b.className='no';setTimeout(()=>b.className='',700)}}});
+const F=[['في الإحلال البسيط يحل عنصر محل','عنصر'],['في الإحلال المزدوج تتبادل المركبات','الأيونات'],['المادة الصلبة المتكونة في المحلول تسمى','راسبًا'],['نتوقع حدوث الإحلال البسيط باستعمال سلسلة','النشاط']];
+const bank=mix(F.map(f=>f[1]));
+F.forEach(([t])=>{const p=el('p',t+' ',$('fill'));const s=el('select',null,p);['……',...bank].forEach(o=>el('option',o,s))});
+function checkFill(){let c=0;$('fill').querySelectorAll('select').forEach((s,i)=>{const ok=s.value===F[i][1];s.style.background=ok?'var(--ok)':'var(--no)';if(ok)c++});$('ff').textContent=c+' من '+F.length}
+const load=k=>{try{return localStorage.getItem(k)}catch(e){return null}},save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+$('essay').value=load('ih-essay')||'';$('essay').oninput=e=>save('ih-essay',e.target.value);
+let hon=[];try{hon=JSON.parse(load('ih-honor'))||[]}catch(e){}
+function drawH(){$('hl').textContent='';hon.forEach(h=>el('li',h,$('hl')));save('ih-honor',JSON.stringify(hon))}
+function addH(){const n=$('nm').value.trim();if(!n)return;hon.push([n,$('why').value.trim(),$('st').value].filter(Boolean).join(' — '));$('nm').value=$('why').value='';drawH()}
+function copyH(){Promise.resolve().then(()=>navigator.clipboard.writeText(hon.join('\n'))).then(()=>$('hm').textContent='تم النسخ',()=>$('hm').textContent='تعذّر النسخ')}
+let arm=false;function clearH(){if(!arm){arm=true;$('clr').textContent='اضغطي مرة ثانية للتأكيد';return}arm=false;$('clr').textContent='مسح القائمة';hon=[];drawH()}
+drawH();
+const RANK={Mg:3,Zn:2,Cu:1,Ag:0},COL={Mg:'#b8bec4',Zn:'#8d99a3',Cu:'#b87333',Ag:'#d9dde1'},SOL={'AgNO₃':['Ag','#e8f4fb'],'Cu(NO₃)₂':['Cu','#5bb8e8'],'Zn(NO₃)₂':['Zn','#e8f4fb']};
+function note(t){el('li',t,$('log'))}
+function resetLab(){const m=$('lm').value,s=$('ls').value;$('strip').setAttribute('fill',COL[m]);$('liq').style.fill=SOL[s][1];$('dep').style.opacity=0;$('lr').textContent='اختاري ثم توقّعي قبل أن تبدئي.';$('le').textContent='—'}
+function runLab(){resetLab();const m=$('lm').value,s=$('ls').value,[x,c]=SOL[s];let msg,eq;
+if(RANK[m]>RANK[x]){$('dep').setAttribute('fill',COL[x]);$('dep').style.opacity=.9;
+const nit=m+'(NO₃)₂',ag=x==='Ag';eq=`${m}(s) + ${ag?'2':''}${s}(aq) → ${nit}(aq) + ${ag?'2':''}${x}(s)`;
+msg=`حدث تفاعل: ترسبت ${x} على شريحة ${m}`;
+if(m==='Cu'){$('liq').style.fill=SOL['Cu(NO₃)₂'][1];msg+='، وأصبح المحلول أزرق'}else if(x==='Cu'){$('liq').style.fill=SOL['AgNO₃'][1];msg+='، وبهت اللون الأزرق'}}
+else{eq=`${m}(s) + ${s}(aq) → NR`;msg=m===x?'لا تفاعل: الفلز نفسه موجود في المحلول.':`لا تفاعل: ${m} أقل نشاطًا من ${x}.`}
+$('lr').textContent=msg;$('le').textContent=eq;note(eq)}
+$('lm').onchange=$('ls').onchange=resetLab;resetLab();
+function mixT(i){const d=[['#bfe3f7','تكوّن راسب أزرق من Cu(OH)₂.','2NaOH(aq) + CuCl₂(aq) → 2NaCl(aq) + Cu(OH)₂(s)'],['#e8f4fb','تكوّن ماء، ولا يظهر تغير واضح للعين.','Ca(OH)₂(aq) + 2HCl(aq) → CaCl₂(aq) + 2H₂O(l)'],['#e8f4fb','تصاعد غاز HCN السام، لذلك لا تُجرى هذه التجربة في المختبر المدرسي.','KCN(aq) + HBr(aq) → KBr(aq) + HCN(g)']][i];
+$('tl').style.fill=d[0];$('ppt').style.opacity=i===0?1:0;$('gas').style.opacity=i===2?1:0;$('mr').textContent=d[1];$('me').textContent=d[2];note(d[2])}
+</script>
+</body>
+</html>
